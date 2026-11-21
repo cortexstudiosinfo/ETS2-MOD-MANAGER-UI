@@ -8,13 +8,21 @@
 
 [![Latest release](https://img.shields.io/github/v/release/cortexstudiosinfo/ETS2-MOD-MANAGER-UI?style=flat-square&color=6ce4cf&label=Download)](https://github.com/cortexstudiosinfo/ETS2-MOD-MANAGER-UI/releases/latest)
 ![Platform](https://img.shields.io/badge/Windows-Desktop-173f50?style=flat-square)
-![New release](https://img.shields.io/badge/Update-V5.8.0-6ce4cf?style=flat-square)
+![New release](https://img.shields.io/badge/Update-V5.9.0-6ce4cf?style=flat-square)
 
 [**Download**](https://github.com/cortexstudiosinfo/ETS2-MOD-MANAGER-UI/releases/latest) · [**Join Discord**](https://discord.gg/UUfsc89HNv) · [**Support**](mailto:cortex.studios.info@gmail.com) · [**Español**](#español)
 
 </div>
 
-## What's new in V5.8.0
+## What's new in V5.9.0
+
+- **ETS2 bus routes:** create bus routes with Job Dispatcher from the desktop app or the in-game F8 panel.
+- **Bug fixes.**
+- **Translations:** the full interface is available in all 13 supported languages.
+
+[**Download V5.9.0 for Windows**](https://github.com/cortexstudiosinfo/ETS2-MOD-MANAGER-UI/releases/tag/V5.9.0)
+
+### Previous release highlights: V5.8.0
 
 - **F8 map:** company logos, grouping of nearby locations and responsive layout improvements.
 - **3D previews:** better handling of original textures, materials, paint, transparency and normal maps for trucks, trailers and cargo in ETS2 and ATS.
@@ -41,7 +49,8 @@ Press **F8** to open the in-game Job Dispatcher without switching away from your
 - **Current location:** detect your departure location when you are at a company.
 - **3D preview:** review your cargo and, for Quick Jobs, the selected truck before creating the job.
 - **Route preferences and delivery difficulty:** adjust the available options to suit the delivery you want to create.
-- **Three job types:** collect a company trailer, use your own attached trailer, or choose a Quick Job with a supplied truck.
+- **Freight jobs:** collect a company trailer, use your own attached trailer, or choose a Quick Job with a supplied truck.
+- **Bus routes in ETS2:** select your departure, destination and a compatible bus.
 
 ### Expanded maps and mod compatibility
 
@@ -71,7 +80,7 @@ For F8 to work, Truck Manager must remain running with the correct game and prof
 | **Presets** | Save mod combinations, share them with codes and import another player's setup. |
 | **Profiles & saves** | Detect ETS2 and ATS profiles, select a save and use a custom game home directory. Steam Cloud profiles have feature restrictions. |
 | **Profile Editor** | Edit player/company details, money, level and skills; unlock map progress, dealerships and recruitment agencies where supported. |
-| **Job Dispatcher** | Create custom jobs in the app or through F8, select companies and compatible cargo, configure delivery options and review a 3D preview. |
+| **Job Dispatcher** | Create freight jobs in ETS2 and ATS and bus routes in ETS2 from the desktop app or the F8 panel. |
 | **RPM & LED Studio** | Configure Logitech G923 RPM LEDs, engine-start effects, gear-change blinking and reverse effects. Adjust thresholds and wheel-centering settings. |
 | **Account** | Link Discord, view your account information and manage language preferences. |
 
@@ -84,6 +93,7 @@ Presets share a **mod configuration**, not the mod files. Install the required l
 | **Company trailer / Pick up trailer** | Use your truck and collect the job's trailer at the selected company. |
 | **Your trailer** | Use your attached personal trailer and select compatible cargo, departure and destination companies. |
 | **Quick job** | Choose a supplied truck recommended for the selected cargo, without needing to own one. |
+| **Bus route (ETS2)** | Choose a departure, a destination and a compatible bus. |
 
 Job preparation depends on the loaded profile and game state. Follow the application's readiness message before accepting a generated offer.
 
@@ -113,7 +123,7 @@ Availability depends on the detected truck and game version. Truck Manager autom
 3. Open **Job Dispatcher** in Truck Manager and complete the resource preparation when prompted.
 4. Start the selected game and load the matching profile.
 5. Keep Truck Manager running, either with its window open or in the system tray, and press **F8** in the game.
-6. Select your job type, departure, cargo and destination. Configure the available delivery options, review the preview and follow the confirmation steps.
+6. Select your job type, departure and destination. For freight, choose compatible cargo and delivery options. For a bus route in ETS2, choose a compatible bus.
 
 **Current location works when you are at a company.** If you are elsewhere, choose the departure manually.
 
@@ -140,7 +150,15 @@ Include your app version, game, selected feature, reproduction steps and latest 
 
 Truck Manager reúne mods, orden de carga, presets, perfiles, trabajos y ajustes de conducción en Windows.
 
-### Novedades de V5.8.0
+### Novedades de V5.9.0
+
+- **Rutas de autobús en ETS2:** créalas desde Job Dispatcher en la aplicación o en el panel F8 del juego.
+- **Corrección de errores.**
+- **Traducciones:** toda la interfaz está disponible en los 13 idiomas compatibles.
+
+[**Descargar V5.9.0 para Windows**](https://github.com/cortexstudiosinfo/ETS2-MOD-MANAGER-UI/releases/tag/V5.9.0)
+
+#### Cambios destacados de V5.8.0
 
 - **Mapa F8:** mejora de logos, agrupación de ubicaciones y diseño adaptable.
 - **Vistas previas 3D:** mejor tratamiento de texturas, materiales, pinturas, transparencias y normales de camiones, remolques y cargas de ETS2 y ATS.
@@ -161,7 +179,8 @@ Pulsa **F8** para abrir el Job Dispatcher sin cambiar de ventana. La aplicación
 - **Ubicación actual:** detecta el punto de salida cuando estás en una empresa.
 - **Vista previa 3D:** revisa la carga y, en los trabajos rápidos, el camión seleccionado.
 - **Preferencias de ruta y dificultad de entrega:** ajusta las opciones disponibles para preparar el trabajo.
-- **Tres modalidades:** recoger el remolque de una empresa, usar tu propio remolque enganchado o elegir un trabajo rápido con un camión proporcionado.
+- **Trabajos de mercancías:** recoge el remolque de una empresa, usa tu propio remolque enganchado o elige un trabajo rápido con un camión proporcionado.
+- **Rutas de autobús en ETS2:** elige el origen, el destino y un autobús compatible.
 
 #### Mapas ampliados y compatibilidad con mods
 
@@ -189,7 +208,7 @@ Para utilizar F8, Truck Manager debe seguir ejecutándose con el juego y perfil 
 - **Presets:** guarda combinaciones, compártelas mediante códigos e importa las de otros jugadores. Los presets no descargan los mods.
 - **Perfiles y partidas:** detección de ETS2/ATS, selección de partidas, directorios personalizados y perfiles Steam Cloud con restricciones.
 - **Editor de perfiles:** datos del jugador y empresa, dinero, nivel, habilidades, mapa, concesionarios y agencias, según la compatibilidad.
-- **Job Dispatcher:** trabajos personalizados, empresas, cargas compatibles, opciones de entrega y vista previa 3D desde la aplicación o F8.
+- **Job Dispatcher:** crea trabajos de mercancías en ETS2 y ATS y rutas de autobús en ETS2 desde la aplicación o el panel F8.
 - **RPM y LED Studio:** LEDs del Logitech G923, efectos de arranque, cambio de marcha y marcha atrás, umbrales y centrado del volante.
 - **Cuenta:** vinculación con Discord, información de roles y selección de idioma.
 
@@ -210,7 +229,7 @@ Controles en tiempo real de potencia, longitud de marchas, restauración **Defau
 3. Entra en **Job Dispatcher** y completa la preparación de recursos cuando se solicite.
 4. Inicia el juego y carga el mismo perfil.
 5. Mantén Truck Manager abierto o en segundo plano y pulsa **F8**.
-6. Elige el tipo de trabajo, salida, carga y destino. Configura las opciones de entrega, revisa la vista previa y sigue los pasos de confirmación.
+6. Elige el tipo de trabajo, el origen y el destino. Para mercancías, selecciona la carga y las opciones de entrega. Para una ruta de autobús en ETS2, elige un autobús compatible.
 
 **La detección de ubicación requiere estar en una empresa.** Si estás en otro lugar, selecciona la salida manualmente.
 
